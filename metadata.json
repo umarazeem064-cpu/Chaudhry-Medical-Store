@@ -1,0 +1,6 @@
+{
+  "name": "Chaudhry Medical Store",
+  "description": "Trusted community pharmacy and medical store at 153 Shalimar Link Road, Gunj Mughalpura, Lahore. Genuine medicines, monitored cold-chain storage, and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
